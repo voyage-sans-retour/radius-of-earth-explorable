@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Freckle+Face&display=swap");
+
+body {
+  background-color: rgb(215, 206, 166);
+  color: rgb(61, 29, 3);
+  text-align: center;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Freckle face", Helvetica;
+}
+
+p {
+  font-family: Helvetica;
+}
