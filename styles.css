@@ -15,3 +15,28 @@ h3 {
 p {
   font-family: Helvetica;
 }
+
+#CCircle {
+  background-color: rgb(66, 101, 165);
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 2px solid rgb(231, 228, 219);
+  margin: auto;
+}
+
+.angle-button {
+  background-color: rgb(219, 214, 191);
+  color: rgb(61, 29, 3);
+  border: 2px solid rgb(61, 29, 3);
+  border-radius: 5px;
+}
+
+.angle-button:hover {
+  box-shadow: 0px 0px 5px rgb(156, 123, 95);
+}
+
+#angleImages {
+  margin-top: 20px;
+  width: 200px;
+}

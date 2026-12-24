@@ -20,9 +20,36 @@
       alt="a portrait of Eratosthenes"
     />
 
-    <h2>A Review of Geometry</h2>
-    <h3>Alternate Interior Angles</h3>
-    <h3>Circles and Circumfrence</h3>
+    <h2>Circumfrence</h2>
+    <p>
+      Circumfrence is the measure of the perimeter of the circle. If we take the
+      radius of the circle and put it on the perimeter, we will only be able to
+      put it on twice before we run out of room. A small gap will be left over,
+      measuring 3.14 units.
+    </p>
+    <input id="CSlider" type="range" min="2" max="25" value="10" />
+    <p>Radius: <span id="radiusLabel">10</span> units</p>
+    <p>Circumfrence: <span id="CLabel">63</span> units</p>
+    <div id="CCircle"></div>
+    <p>
+      From this we can conclude that the circumfrence of any circle is the
+      radius * 2 * pi
+    </p>
+
+    <h2>Parallel Lines</h2>
+    <p>
+      Two lines that are parallel are at exactly the same angle, and they will
+      never touch no matter how far they extend. When a <b>transversal</b> is
+      extended through them, it meets both lines at the same angle. This forms a
+      series of congruent angles. Click each button to familiarize yourself with
+      them.
+    </p>
+    <button class="angle-button" id="corresponding">Corresponding</button>
+    <button class="angle-button" id="altInterior">Alternate Interior</button>
+    <button class="angle-button" id="altExterior">Alternate Exterior</button>
+    <button class="angle-button" id="vertical">Vertical Angles</button>
+    <img id="angleImages" src="assets/vertical.jpg" />
+    <p id="angleDesc"></p>
 
     <h2>Eratosthenes' Method</h2>
 
@@ -30,4 +57,5 @@
 
     <h2>Conclusion</h2>
   </body>
+  <script src="script.js"></script>
 </html>
