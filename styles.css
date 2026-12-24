@@ -12,16 +12,14 @@ h3 {
   font-family: "Freckle face", Helvetica;
 }
 
-p {
+p,
+li {
   font-family: Helvetica;
 }
 
 #CCircle {
-  background-color: rgb(66, 101, 165);
   width: 100px;
   height: 100px;
-  border-radius: 50%;
-  border: 2px solid rgb(231, 228, 219);
   margin: auto;
 }
 
@@ -37,6 +35,7 @@ p {
 }
 
 #angleImages {
-  margin-top: 20px;
-  width: 200px;
+  width: 500px;
+  height: 400px;
+  margin: auto 20px;
 }
