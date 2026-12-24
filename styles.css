@@ -23,14 +23,14 @@ li {
   margin: auto;
 }
 
-.angle-button {
+button {
   background-color: rgb(219, 214, 191);
   color: rgb(61, 29, 3);
   border: 2px solid rgb(61, 29, 3);
   border-radius: 5px;
 }
 
-.angle-button:hover {
+button:hover {
   box-shadow: 0px 0px 5px rgb(156, 123, 95);
 }
 
@@ -38,4 +38,9 @@ li {
   width: 500px;
   height: 400px;
   margin: auto 20px;
+}
+
+.diagram {
+  width: 400px;
+  height: 400px;
 }

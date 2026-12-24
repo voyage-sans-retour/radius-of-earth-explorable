@@ -1,3 +1,4 @@
+<!--make equation bigger-->
 <!doctype html>
 <html lang="en">
   <head>
@@ -24,17 +25,20 @@
     <p>
       Circumfrence is the measure of the perimeter of the circle. If we take the
       radius of the circle and put it on the perimeter, we will only be able to
-      put it on twice before we run out of room. A small gap will be left over,
-      measuring 3.14 units.
+      put it on six times before we run out of room.
     </p>
     <input id="CSlider" type="range" min="2" max="25" value="10" />
     <p>Radius: <span id="radiusLabel">10</span> units</p>
     <p>Circumfrence: <span id="CLabel">63</span> units</p>
-    <div id="CCircle"></div>
+    <img src="assets/circle.png" id="CCircle" />
     <p>
-      From this we can conclude that the circumfrence of any circle is the
-      radius * 2 * pi
+      π is about 3.14. Let's break it up into two sections: 3 and 0.14. The
+      small gap left over in every circle is about 0.283 of a radius. This is
+      0.14 x 2. The circle's radius could be stretched around it six times. This
+      is 3 x 2. Therefore, the circumfrence of any circle is 2 * π * the radius.
     </p>
+
+    <p class="equation">C = 2πr</p>
 
     <h2>Parallel Lines</h2>
     <p>
@@ -69,10 +73,49 @@
     <img id="angleImages" src="assets\parallel-transversal.png" />
 
     <h2>Eratosthenes' Method</h2>
+    <p>
+      Eratosthenes heard from travelers that there was an interesting well in
+      Syene. At noon on the summer solstice, sunlight shown into the well
+      completely, without casting any shadows. This meant the sun was directly
+      overhead.
+    </p>
+
+    <p>
+      Move this slider to position the sun directly overhead Syene (modern day
+      Aswan, Egypt)
+    </p>
+    <input type="range" />
+    <button>Restart</button>
+
+    <p>
+      Back in Alexandria, Eratosthenes measured the angle of a shadows cast by
+      the sun at noon on the summer solstice, and found it to be 7 degrees. He
+      drafted this diagram:
+    </p>
+
+    <img src="assets/diagram1.jpg" class="diagram" />
+
+    <p>
+      In this rendition, the Earth is a blue circle and each city a red dot.
+      Notice how the 2 rays of sunlight are parallel? What if we drew a
+      transversal through Alexandria to the center of the Earth? Do these angles
+      look familiar?
+    </p>
+
+    <img src="assets/diagram2.jpg" class="diagram" />
+
+    <p>
+      The final piece needed to solve this problem is the distance between Syene
+      and Alexandria. Eratosthenes hired surveyors to find this out:
+    </p>
 
     <h2>Your Turn</h2>
 
     <h2>Conclusion</h2>
+    <p>
+      Eratosthene's number is not <i>completely</i> correct because he had to
+      make a couple of assumptions.
+    </p>
   </body>
   <script src="script.js"></script>
 </html>

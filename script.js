@@ -20,17 +20,17 @@ const altExterior = document.getElementById("altExterior");
 const vertical = document.getElementById("vertical");
 
 corresponding.addEventListener("click", () => {
-  document.getElementById("angleImages").src = "assets/corresponding.jpg";
+  document.getElementById("angleImages").src = "assets/corresponding.png";
 });
 
 altInterior.addEventListener("click", () => {
-  document.getElementById("angleImages").src = "assets/alternate-interior.jpg";
+  document.getElementById("angleImages").src = "assets/alternate-interior.png";
 });
 
 altExterior.addEventListener("click", () => {
-  document.getElementById("angleImages").src = "assets/alternate-exterior.jpg";
+  document.getElementById("angleImages").src = "assets/alternate-exterior.png";
 });
 
 vertical.addEventListener("click", () => {
-  document.getElementById("angleImages").src = "assets/vertical.jpg";
+  document.getElementById("angleImages").src = "assets/vertical.png";
 });
