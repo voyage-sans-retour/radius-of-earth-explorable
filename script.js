@@ -34,3 +34,28 @@ altExterior.addEventListener("click", () => {
 vertical.addEventListener("click", () => {
   document.getElementById("angleImages").src = "assets/vertical.png";
 });
+
+/* Method Exhibit */
+const dragSlider = document.getElementById("dragSlider");
+const dragRay = document.getElementById("ray-drag");
+let rayPos = -70;
+
+dragSlider.addEventListener("input", () => {
+  if ((dragSlider.value += 1)) {
+    rayPos += 2;
+    document.getElementById("ray-drag").style.top = rayPos + "px";
+  } else if ((dragSlider.value -= 1)) {
+    rayPos -= 2;
+    document.getElementById("ray-drag").style.top = rayPos + "px";
+  }
+
+  if ((rayPos = 0)) {
+  }
+});
+
+/* Your Turn Exhibit */
+const solutionB = document.getElementById("solutionB");
+
+solutionB.addEventListener("click", () => {
+  document.document.getElementById("solution").style.display = "block";
+});

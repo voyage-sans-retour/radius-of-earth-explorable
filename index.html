@@ -24,13 +24,14 @@
     <h2>Circumfrence</h2>
     <p>
       Circumfrence is the measure of the perimeter of the circle. If we take the
-      radius of the circle and put it on the perimeter, we will only be able to
-      put it on six times before we run out of room.
+      radius of a circle and put it on the perimeter, we will only be able to
+      put it on six times before we run out of room, no matter how big the
+      circle is.
     </p>
     <input id="CSlider" type="range" min="2" max="25" value="10" />
+    <img src="assets/circle.png" id="CCircle" />
     <p>Radius: <span id="radiusLabel">10</span> units</p>
     <p>Circumfrence: <span id="CLabel">63</span> units</p>
-    <img src="assets/circle.png" id="CCircle" />
     <p>
       π is about 3.14. Let's break it up into two sections: 3 and 0.14. The
       small gap left over in every circle is about 0.283 of a radius. This is
@@ -80,12 +81,16 @@
       overhead.
     </p>
 
-    <p>
-      Move this slider to position the sun directly overhead Syene (modern day
-      Aswan, Egypt)
+    <p id="sliderActivity">
+      Move this slider to position the sun's rays directly overhead Syene
+      (modern day Aswan, Egypt)
     </p>
-    <input type="range" />
-    <button>Restart</button>
+    <input id="dragSlider" type="range" value="0" min="0" max="10" />
+    <br />
+    <div class="drag-container">
+      <img src="assets/drag-earth.png" id="earth-drag" />
+      <img src="assets/drag-rays.png" id="ray-drag" />
+    </div>
 
     <p>
       Back in Alexandria, Eratosthenes measured the angle of a shadows cast by
@@ -106,10 +111,25 @@
 
     <p>
       The final piece needed to solve this problem is the distance between Syene
-      and Alexandria. Eratosthenes hired surveyors to find this out:
+      and Alexandria. Eratosthenes hired surveyors to find this out: about 800
+      kilometers.
     </p>
 
     <h2>Your Turn</h2>
+
+    <p>
+      Now we have everything we need to solve this problem. What is the
+      circumfrence of the Earth? Try to figure it out and then click on the
+      solution to see if you got it right!
+    </p>
+
+    <button>Hint #1</button>
+    <button>Hint #2</button>
+    <button id="solutionB">Solution</button>
+
+    <p id="hint1"></p>
+    <p id="hint2"></p>
+    <img id="solution" src="assets/solution.png" />
 
     <h2>Conclusion</h2>
     <p>
