@@ -14,6 +14,7 @@ CSlider.addEventListener("input", () => {
 });
 
 /* Parallel Lines Exhibit */
+
 const corresponding = document.getElementById("corresponding");
 const altInterior = document.getElementById("altInterior");
 const altExterior = document.getElementById("altExterior");
@@ -37,6 +38,7 @@ vertical.addEventListener("click", () => {
 });
 
 /* Method Exhibit */
+
 const dragSlider = document.getElementById("dragSlider");
 const dragRay = document.getElementById("ray-drag");
 const sliderActivity = document.getElementById("sliderActivity");
@@ -51,6 +53,7 @@ dragSlider.addEventListener("input", () => {
 });
 
 /* Your Turn Exhibit */
+
 const solutionB = document.getElementById("solutionB");
 const solutionImage = document.getElementById("solutionImage");
 
