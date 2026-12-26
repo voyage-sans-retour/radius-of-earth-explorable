@@ -23,8 +23,8 @@ li {
 }
 
 .equation {
-  color: rgb(88, 36, 17);
   font-size: 2rem;
+  color: rgb(105, 23, 23);
 }
 
 #CCircle {
@@ -80,4 +80,14 @@ button:hover {
 #solutionImage {
   width: 10px;
   height: 10px;
+}
+
+footer p,
+a {
+  font-size: 0.75rem;
+  color: rgb(131, 97, 72);
+}
+
+footer {
+  margin-top: 70px;
 }
