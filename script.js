@@ -39,6 +39,7 @@ vertical.addEventListener("click", () => {
 const dragSlider = document.getElementById("dragSlider");
 const dragRay = document.getElementById("ray-drag");
 let rayPos = -70;
+let ogVal = 0;
 
 dragSlider.addEventListener("input", () => {
   if ((dragSlider.value += 1)) {
@@ -50,6 +51,7 @@ dragSlider.addEventListener("input", () => {
   }
 
   if ((rayPos = 0)) {
+    //find a way to make this stop
   }
 });
 
@@ -57,5 +59,20 @@ dragSlider.addEventListener("input", () => {
 const solutionB = document.getElementById("solutionB");
 
 solutionB.addEventListener("click", () => {
-  document.document.getElementById("solution").style.display = "block";
+  document.document.getElementById("solutionImage").src = "assets/solution.png";
+  document.document.getElementById("solutionImage").style.width = 300 + "px";
+  document.document.getElementById("solutionImage").style.height = 300 + "px";
+});
+
+const hint1B = document.getElementById("hint1B");
+const hint2B = document.getElementById("hint2B");
+const hint1T = document.getElementById("hint1T");
+const hint2T = document.getElementById("hint2T");
+
+hint1B.addEventListener("click", () => {
+  hint1T.textContent = "Use ratios to help you.";
+});
+
+hint2B.addEventListener("click", () => {
+  hint2T.textContent = "The number of angles in a circle is 360°.";
 });

@@ -26,17 +26,19 @@
       Circumfrence is the measure of the perimeter of the circle. If we take the
       radius of a circle and put it on the perimeter, we will only be able to
       put it on six times before we run out of room, no matter how big the
-      circle is.
+      circle is. See it yourself by enlarging the circle. Also observe the
+      circumfrence, which we will talk about next.
     </p>
-    <input id="CSlider" type="range" min="2" max="25" value="10" />
+    <input id="CSlider" type="range" min="2" max="25" value="5" />
     <img src="assets/circle.png" id="CCircle" />
     <p>Radius: <span id="radiusLabel">10</span> units</p>
     <p>Circumfrence: <span id="CLabel">63</span> units</p>
     <p>
       π is about 3.14. Let's break it up into two sections: 3 and 0.14. The
       small gap left over in every circle is about 0.283 of a radius. This is
-      0.14 x 2. The circle's radius could be stretched around it six times. This
-      is 3 x 2. Therefore, the circumfrence of any circle is 2 * π * the radius.
+      0.14 x 2. The circle's complete radius could be stretched around it six
+      times. This is 3 * 2. Therefore, the circumfrence of any circle is 2 * π *
+      the radius.
     </p>
 
     <p class="equation">C = 2πr</p>
@@ -45,16 +47,16 @@
     <p>
       Two lines that are parallel are at exactly the same angle, and they will
       never touch no matter how far they extend. When a <b>transversal</b> (in
-      red) is extended through them, it meets both lines at the same angle. This
+      red) is drawn through them, it meets both lines at the same angle. This
       forms different pairs of congruent angles.
     </p>
+    <img class="angleImages" src="assets\parallel-transversal.png" />
     <p>
       Here is the definition for each pair. Try to picture it yourself, then
       click on the button to see if you were right. Same color angles are
       congruent.
     </p>
     <ul>
-      <li><b>Corresponding Angles: </b></li>
       <li>
         <b>Alternate Interior Angles: </b>are on opposite sides of the
         transversal, facing the inside
@@ -66,24 +68,31 @@
       <li>
         <b>Vertical Angles: </b>share a vertex and form when two rays intersect
       </li>
+
+      <li><b>Corresponding Angles:</b> meet at matching corners</li>
     </ul>
-    <button class="angle-button" id="corresponding">Corresponding</button>
     <button class="angle-button" id="altInterior">Alternate Interior</button>
     <button class="angle-button" id="altExterior">Alternate Exterior</button>
     <button class="angle-button" id="vertical">Vertical Angles</button>
-    <img id="angleImages" src="assets\parallel-transversal.png" />
+    <button class="angle-button" id="corresponding">Corresponding</button>
+    <br />
+    <img
+      id="angleImages"
+      class="angleImages"
+      src="assets\parallel-transversal.png"
+    />
 
     <h2>Eratosthenes' Method</h2>
     <p>
       Eratosthenes heard from travelers that there was an interesting well in
-      Syene. At noon on the summer solstice, sunlight shown into the well
-      completely, without casting any shadows. This meant the sun was directly
-      overhead.
+      Syene (modern day Aswan, Egypt). At noon on the summer solstice, sunlight
+      shown into the well completely, without casting any shadows. This meant
+      the sun was directly overhead.
     </p>
 
     <p id="sliderActivity">
-      Move this slider to position the sun's rays directly overhead Syene
-      (modern day Aswan, Egypt)
+      Move this slider to position the sun's rays directly overhead Syene. (The
+      red dot labeled S)
     </p>
     <input id="dragSlider" type="range" value="0" min="0" max="10" />
     <br />
@@ -101,7 +110,6 @@
     <img src="assets/diagram1.jpg" class="diagram" />
 
     <p>
-      In this rendition, the Earth is a blue circle and each city a red dot.
       Notice how the 2 rays of sunlight are parallel? What if we drew a
       transversal through Alexandria to the center of the Earth? Do these angles
       look familiar?
@@ -123,18 +131,21 @@
       solution to see if you got it right!
     </p>
 
-    <button>Hint #1</button>
-    <button>Hint #2</button>
+    <button id="hint1B">Hint #1</button>
+    <button id="hint2B">Hint #2</button>
     <button id="solutionB">Solution</button>
 
-    <p id="hint1"></p>
-    <p id="hint2"></p>
-    <img id="solution" src="assets/solution.png" />
+    <p id="hint1T"></p>
+    <p id="hint2T"></p>
+    <img id="solutionImage" src="" />
 
     <h2>Conclusion</h2>
     <p>
-      Eratosthene's number is not <i>completely</i> correct because he had to
-      make a couple of assumptions.
+      The value for the circumfrence of the Earth that we have today, with the
+      help of modern technology, is 40,075 km. Eratosthene's measurement could
+      not reach this precision because he had to make some assumptions, like
+      Alexandria being directly north of Syene. But with his simple and clever
+      method, he was able to reach an estimate very close to the modern value.
     </p>
   </body>
   <script src="script.js"></script>
