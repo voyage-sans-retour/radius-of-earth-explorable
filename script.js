@@ -18,50 +18,46 @@ const corresponding = document.getElementById("corresponding");
 const altInterior = document.getElementById("altInterior");
 const altExterior = document.getElementById("altExterior");
 const vertical = document.getElementById("vertical");
+const angleImages = document.getElementById("angleImages");
 
 corresponding.addEventListener("click", () => {
-  document.getElementById("angleImages").src = "assets/corresponding.png";
+  angleImages.src = "assets/corresponding.png";
 });
 
 altInterior.addEventListener("click", () => {
-  document.getElementById("angleImages").src = "assets/alternate-interior.png";
+  angleImages.src = "assets/alternate-interior.png";
 });
 
 altExterior.addEventListener("click", () => {
-  document.getElementById("angleImages").src = "assets/alternate-exterior.png";
+  angleImages.src = "assets/alternate-exterior.png";
 });
 
 vertical.addEventListener("click", () => {
-  document.getElementById("angleImages").src = "assets/vertical.png";
+  angleImages.src = "assets/vertical.png";
 });
 
 /* Method Exhibit */
 const dragSlider = document.getElementById("dragSlider");
 const dragRay = document.getElementById("ray-drag");
-let rayPos = -70;
-let ogVal = 0;
+const sliderActivity = document.getElementById("sliderActivity");
 
 dragSlider.addEventListener("input", () => {
-  if ((dragSlider.value += 1)) {
-    rayPos += 2;
-    document.getElementById("ray-drag").style.top = rayPos + "px";
-  } else if ((dragSlider.value -= 1)) {
-    rayPos -= 2;
-    document.getElementById("ray-drag").style.top = rayPos + "px";
-  }
+  dragRay.style.transform = `translateY(${dragSlider.value}px)`;
 
-  if ((rayPos = 0)) {
-    //find a way to make this stop
+  if (dragSlider.value >= 190) {
+    sliderActivity.textContent = "You got it!";
+    sliderActivity.style.color = "green";
   }
 });
 
 /* Your Turn Exhibit */
 const solutionB = document.getElementById("solutionB");
+const solutionImage = document.getElementById("solutionImage");
 
 solutionB.addEventListener("click", () => {
-  document.document.getElementById("solutionImage").src = "assets/solution.png";
-  document.document.getElementById("solutionImage").style.width = 300 + "px";
-  document.document.getElementById("solutionImage").style.height = 300 + "px";
+  solutionImage.src = "assets/solution.png";
+  solutionImage.style.width = 300 + "px";
+  solutionImage.style.height = 300 + "px";
 });
 
 const hint1B = document.getElementById("hint1B");
