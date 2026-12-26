@@ -8,5 +8,5 @@ This explorable walks the user through the method Eratosthenes used to calculate
 
 - The portrait of Eratosthenes at the beginning is from his (wikipedia page)[https://en.wikipedia.org/wiki/Eratosthenes]
 - All other images are drawn by me
-- Header font is (Freckle Face)[https://fonts.google.com/specimen/Freckle+Face?preview.script=Latn]
-- Made for (Hack Club Explorables)[https://explorables.hackclub.com/explore]
+- Header font is [Freckle Face](https://fonts.google.com/specimen/Freckle+Face?preview.script=Latn)
+- Made for [Hack Club Explorables](https://explorables.hackclub.com/explore)
